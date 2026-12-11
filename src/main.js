@@ -4,7 +4,7 @@ import { PAIRS } from "./pairs.js";
 const CARD_COUNTS = [16, 24, 36, 48];
 const DEFAULT_CARD_COUNT = 16;
 const FLIP_BACK_DELAY = 900;
-const RESULT_DELAY = 550;
+const RESULT_DELAY = 900;
 const MAX_CARD_SIZE = 120;
 const MIN_CARD_SIZE = 24;
 

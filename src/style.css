@@ -240,19 +240,32 @@ body {
   -webkit-user-drag: none;
 }
 
+.card.matched {
+  animation: matchDisappear 0.45s cubic-bezier(0.4, 0, 0.2, 1) 0.35s forwards;
+  pointer-events: none;
+}
+
+@keyframes matchDisappear {
+  0% {
+    transform: scale(1);
+    opacity: 1;
+  }
+
+  35% {
+    transform: scale(1.06);
+    opacity: 1;
+  }
+
+  100% {
+    transform: scale(0.55);
+    visibility: hidden;
+    opacity: 0;
+  }
+}
+
 .card.matched .card-front {
   box-shadow: inset 0 0 0 3px #22c55e,
   0 2px 5px rgba(15, 23, 42, 0.18);
-}
-
-.card.matched .card-inner {
-  animation: matchPulse 0.35s ease;
-}
-
-@keyframes matchPulse {
-  50% {
-    transform: rotateY(180deg) scale(1.05);
-  }
 }
 
 @media (hover: hover) and (pointer: fine) {
@@ -596,8 +609,13 @@ body {
   }
 
   .overlay,
-  .dialog,
-  .card.matched .card-inner {
+  .dialog {
+    animation: none;
+  }
+
+  .card.matched {
+    visibility: hidden;
+    opacity: 0;
     animation: none;
   }
 }
