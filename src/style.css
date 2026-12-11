@@ -152,11 +152,24 @@ body {
 }
 
 .board {
+  position: relative;
   display: grid;
   justify-content: center;
   align-content: center;
 
+  isolation: isolate;
   touch-action: manipulation;
+}
+
+.board::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  background: #edf0f4;
+  border: 1px solid rgba(15, 23, 42, 0.06);
+  border-radius: 18px;
+
+  inset: -10px;
 }
 
 .card {
