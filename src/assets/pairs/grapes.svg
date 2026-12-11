@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-labelledby="01_fruits-grapes-title">
+  <title id="01_fruits-grapes-title">Виноград</title>
+  <g fill="none" stroke="#293F3A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M32 19C30 12 34 7 38 5" fill="none"/>
+    <path d="M34 15C42 17 49 13 51 6C42 4 36 8 34 15Z" fill="#7CBA91"/>
+    <circle cx="23" cy="23" r="8" fill="#A190CF"/>
+    <circle cx="39" cy="23" r="8" fill="#A190CF"/>
+    <circle cx="16" cy="35" r="8" fill="#A190CF"/>
+    <circle cx="31" cy="35" r="8" fill="#A190CF"/>
+    <circle cx="46" cy="35" r="8" fill="#A190CF"/>
+    <circle cx="24" cy="47" r="8" fill="#A190CF"/>
+    <circle cx="39" cy="47" r="8" fill="#A190CF"/>
+    <circle cx="32" cy="56" r="5" fill="#A190CF"/>
+    <path d="M20 21L21 20M28 33L29 32M36 45L37 44" fill="none" stroke="#FFF3D9" stroke-width="2.4"/>
+  </g>
+</svg>

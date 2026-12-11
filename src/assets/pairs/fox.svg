@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-labelledby="03_animals-fox-title">
+  <title id="03_animals-fox-title">Лиса</title>
+  <g fill="none" stroke="#293F3A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M10 30L9 7L27 19L37 19L55 7L54 30L58 35C53 45 43 54 32 58C21 54 11 45 6 35Z" fill="#F3A15D"/>
+    <path d="M14 14L23 21L15 26Z" fill="#FFF3D9" stroke="none"/>
+    <path d="M50 14L41 21L49 26Z" fill="#FFF3D9" stroke="none"/>
+    <path d="M8 35C18 33 25 39 32 48C39 39 46 33 56 35C49 46 41 53 32 56C23 53 15 46 8 35Z" fill="#FFF3D9" stroke="none"/>
+    <path d="M19 33L24 35M45 33L40 35" fill="none"/>
+    <path d="M28 47Q32 44 36 47L32 51Z" fill="#293F3A" stroke-width="1.5"/>
+  </g>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-labelledby="03_animals-rabbit-title">
+  <title id="03_animals-rabbit-title">Заяц</title>
+  <g fill="none" stroke="#293F3A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M20 30C15 21 13 6 20 5C28 4 28 21 28 28M36 28C36 21 36 4 44 5C51 6 49 21 44 30" fill="#FFF3D9"/>
+    <path d="M20 12L23 24M44 12L41 24" fill="none" stroke="#EF7970" stroke-width="4"/>
+    <path d="M32 25C18 25 11 35 12 44C13 53 22 58 32 58C42 58 51 53 52 44C53 35 46 25 32 25Z" fill="#FFF3D9"/>
+    <ellipse cx="23" cy="39" rx="1.6" ry="2.5" fill="#293F3A" stroke="none"/>
+    <ellipse cx="41" cy="39" rx="1.6" ry="2.5" fill="#293F3A" stroke="none"/>
+    <ellipse cx="18" cy="46" rx="4" ry="2.5" fill="#EF7970" stroke="none"/>
+    <ellipse cx="46" cy="46" rx="4" ry="2.5" fill="#EF7970" stroke="none"/>
+    <path d="M29 45L35 45L32 48Z" fill="#EF7970" stroke-width="1.6"/>
+    <path d="M32 48C30 52 27 51 26 50M32 48C34 52 37 51 38 50" fill="none" stroke-width="2"/>
+  </g>
+</svg>

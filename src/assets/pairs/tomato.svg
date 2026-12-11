@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-labelledby="02_vegetables-tomato-title">
+  <title id="02_vegetables-tomato-title">Помидор</title>
+  <g fill="none" stroke="#293F3A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="32" cy="37" rx="24" ry="20" fill="#EF7970"/>
+    <path d="M32 21C30 16 31 10 34 6" fill="none"/>
+    <path d="M32 21L21 15L23 24L14 28L26 29L32 35L37 28L50 26L40 22L42 15Z" fill="#7CBA91"/>
+    <path d="M16 37C15 42 18 47 22 49" fill="none" stroke="#FFF3D9" stroke-width="3"/>
+  </g>
+</svg>

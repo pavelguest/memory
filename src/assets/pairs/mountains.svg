@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-labelledby="04_nature-mountains-title">
+  <title id="04_nature-mountains-title">Горы</title>
+  <g fill="none" stroke="#293F3A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="48" cy="14" r="7" fill="#F6C45B"/>
+    <path d="M5 54L25 13L46 54Z" fill="#8FC7D7"/>
+    <path d="M24 54L42 25L60 54Z" fill="#7CBA91"/>
+    <path d="M17 29L25 13L33 29L27 26L23 30L20 27Z" fill="#FFFCF5"/>
+    <path d="M35 36L42 25L49 36L44 34L41 38L38 34Z" fill="#FFF3D9"/>
+    <path d="M5 54H60" fill="none"/>
+  </g>
+</svg>

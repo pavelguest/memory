@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-labelledby="05_food-pizza-title">
+  <title id="05_food-pizza-title">Пицца</title>
+  <g fill="none" stroke="#293F3A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M10 15L28 58L57 22C43 9 26 6 10 15Z" fill="#F6C45B"/>
+    <path d="M10 15C24 6 43 9 57 22L52 29C38 18 24 16 14 22Z" fill="#F3A15D"/>
+    <circle cx="27" cy="29" r="5" fill="#EF7970"/>
+    <circle cx="39" cy="35" r="4.5" fill="#EF7970"/>
+    <circle cx="28" cy="45" r="4" fill="#EF7970"/>
+    <path d="M20 34L22 38M35 24L38 26M33 49L35 46" fill="none" stroke="#47986C" stroke-width="2.7"/>
+  </g>
+</svg>

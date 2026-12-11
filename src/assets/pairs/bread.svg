@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-labelledby="05_food-bread-title">
+  <title id="05_food-bread-title">Хлеб</title>
+  <g fill="none" stroke="#293F3A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M11 29C3 25 7 13 16 12C22 5 42 5 48 12C57 13 61 25 53 29V51C53 55 50 57 46 57H18C14 57 11 55 11 51Z" fill="#F3A15D"/>
+    <path d="M17 29C12 26 13 19 19 18C25 11 39 11 45 18C51 19 52 26 47 29V49C47 50 46 51 45 51H19C18 51 17 50 17 49Z" fill="#FFF3D9"/>
+    <circle cx="25" cy="27" r="1.2" fill="#F3A15D" stroke="none"/>
+    <circle cx="37" cy="24" r="1.2" fill="#F3A15D" stroke="none"/>
+    <circle cx="39" cy="41" r="1.4" fill="#F3A15D" stroke="none"/>
+    <circle cx="27" cy="43" r="1.1" fill="#F3A15D" stroke="none"/>
+  </g>
+</svg>

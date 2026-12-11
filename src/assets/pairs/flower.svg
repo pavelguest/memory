@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-labelledby="04_nature-flower-title">
+  <title id="04_nature-flower-title">Цветок</title>
+  <g fill="none" stroke="#293F3A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M32 31V58" fill="none" stroke="#47986C" stroke-width="3"/>
+    <path d="M32 51C22 53 15 46 15 41C24 40 30 44 32 51Z" fill="#7CBA91"/>
+    <path d="M32 45C42 47 49 40 49 35C40 34 34 38 32 45Z" fill="#7CBA91"/>
+    <path d="M24 17C18 5 34 0 39 11C51 7 58 21 47 27C51 39 36 45 31 35C19 42 9 29 19 22C17 19 19 15 24 17Z" fill="#EF7970"/>
+    <circle cx="33" cy="23" r="7" fill="#F6C45B"/>
+    <circle cx="31" cy="21" r="1.7" fill="#FFF3D9" stroke="none"/>
+  </g>
+</svg>

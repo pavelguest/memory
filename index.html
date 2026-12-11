@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="ru" class="app-loading">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
+    />
+    <title>Мемори</title>
+    <style>
+      html {
+        background: #f4f6f8;
+      }
+
+      html.app-loading body {
+        visibility: hidden;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="app" class="app">
+      <header class="hud">
+        <div class="hud-item">
+          <span class="hud-label">Время</span>
+          <span id="time" class="hud-value">00:00</span>
+        </div>
+        <div class="hud-item">
+          <span class="hud-label">Пары</span>
+          <span id="pairs" class="hud-value" aria-live="polite">0 / 8</span>
+        </div>
+        <button
+          id="pause-button"
+          class="hud-button"
+          type="button"
+          aria-label="Пауза"
+          title="Пауза"
+        >
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <rect x="7" y="5" width="3.5" height="14" rx="1.75" />
+            <rect x="13.5" y="5" width="3.5" height="14" rx="1.75" />
+          </svg>
+        </button>
+      </header>
+
+      <div id="board-area" class="board-area">
+        <div id="board" class="board" aria-label="Игровое поле"></div>
+      </div>
+    </div>
+
+    <div
+      id="start-screen"
+      class="overlay"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="start-title"
+    >
+      <div class="dialog start-dialog">
+        <h1 id="start-title" class="game-title">Мемори</h1>
+        <p class="subtitle">Найдите все пары как можно быстрее</p>
+
+        <p id="count-label" class="field-label">Количество карт</p>
+        <div
+          id="count-options"
+          class="count-options"
+          role="radiogroup"
+          aria-labelledby="count-label"
+        ></div>
+
+        <button id="start-button" class="button button-primary" type="button">
+          Начать игру
+        </button>
+      </div>
+    </div>
+
+    <div
+      id="pause-screen"
+      class="overlay hidden"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="pause-title"
+      aria-hidden="true"
+    >
+      <div class="dialog pause-dialog">
+        <h2 id="pause-title" class="pause-title">Пауза</h2>
+
+        <div class="pause-stats">
+          <div class="pause-stat">
+            <span class="result-label">Время</span>
+            <span id="pause-time" class="pause-value">00:00</span>
+          </div>
+          <div class="pause-stat">
+            <span class="result-label">Пары</span>
+            <span id="pause-pairs" class="pause-value">0 / 8</span>
+          </div>
+        </div>
+
+        <button id="pause-resume" class="button button-primary" type="button">
+          Продолжить
+        </button>
+        <button id="pause-restart" class="button button-secondary" type="button">
+          Начать заново
+        </button>
+        <button id="pause-change" class="button button-secondary" type="button">
+          Выйти и выбрать карты
+        </button>
+      </div>
+    </div>
+
+    <div
+      id="result-screen"
+      class="overlay hidden"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="result-title"
+      aria-hidden="true"
+    >
+      <div class="dialog result-dialog">
+        <h2 id="result-title" class="result-title">Все пары найдены!</h2>
+        <p class="result-label">Ваше время</p>
+        <p id="result-time" class="result-time">00:00</p>
+        <p id="result-meta" class="result-meta"></p>
+
+        <button id="result-restart" class="button button-primary" type="button">
+          Играть снова
+        </button>
+        <button id="result-change" class="button button-secondary" type="button">
+          Выбрать количество карт
+        </button>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

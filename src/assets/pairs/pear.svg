@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-labelledby="01_fruits-pear-title">
+  <title id="01_fruits-pear-title">Груша</title>
+  <g fill="none" stroke="#293F3A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M32 16C24 16 25 26 19 32C6 45 14 57 32 57C50 57 58 45 45 32C39 26 40 16 32 16Z" fill="#B4D77B"/>
+    <path d="M32 16C31 11 33 7 36 5" fill="none"/>
+    <path d="M34 12C40 14 46 12 48 7C42 4 36 6 34 12Z" fill="#7CBA91"/>
+    <path d="M21 39C17 44 19 49 23 50" fill="none" stroke="#FFFCF5" stroke-width="3"/>
+    <circle cx="40" cy="44" r="1.1" fill="#293F3A" stroke="none"/>
+    <circle cx="37" cy="49" r="1" fill="#293F3A" stroke="none"/>
+  </g>
+</svg>

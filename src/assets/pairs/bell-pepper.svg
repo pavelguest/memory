@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-labelledby="02_vegetables-bell-pepper-title">
+  <title id="02_vegetables-bell-pepper-title">Сладкий перец</title>
+  <g fill="none" stroke="#293F3A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M32 20C31 14 34 8 39 7L42 11C38 13 37 16 37 21Z" fill="#7CBA91"/>
+    <path d="M32 22C23 14 11 20 12 31L15 47C16 56 25 59 32 54C39 59 48 56 49 47L52 31C53 20 41 14 32 22Z" fill="#F6C45B"/>
+    <path d="M25 23C21 33 24 46 26 50M39 23C43 33 40 46 38 50" fill="none" stroke="#D19B3C" stroke-width="2.2"/>
+    <path d="M17 29V34" fill="none" stroke="#FFFCF5" stroke-width="3"/>
+  </g>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-labelledby="03_animals-fish-title">
+  <title id="03_animals-fish-title">Рыба</title>
+  <g fill="none" stroke="#293F3A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M30 21L23 12C34 10 42 16 43 23" fill="#F3A15D"/>
+    <path d="M30 43L27 52C36 52 42 47 43 41" fill="#F3A15D"/>
+    <path d="M18 26L7 18L7 46L18 38" fill="#F3A15D"/>
+    <path d="M14 32C23 12 48 14 58 32C48 50 23 52 14 32Z" fill="#8FC7D7"/>
+    <path d="M41 21C36 27 36 37 41 43" fill="none" stroke="#52899B"/>
+    <path d="M29 28L22 32L29 36Z" fill="#F3A15D"/>
+    <circle cx="47" cy="29" r="2" fill="#293F3A" stroke="none"/>
+    <path d="M56 34L51 34" fill="none" stroke-width="2"/>
+  </g>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-labelledby="04_nature-tree-title">
+  <title id="04_nature-tree-title">Дерево</title>
+  <g fill="none" stroke="#293F3A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M27 33L26 57L38 57L37 33Z" fill="#BB8963"/>
+    <path d="M16 43C5 41 4 28 13 23C10 14 19 7 27 11C33 3 46 8 46 17C57 17 61 29 54 36C53 45 41 49 34 43C28 49 19 48 16 43Z" fill="#7CBA91"/>
+    <path d="M32 55V30M32 40L24 34M32 35L39 29" fill="none" stroke-width="2.4"/>
+    <path d="M18 22C18 18 22 16 26 17" fill="none" stroke="#B4D77B" stroke-width="3"/>
+  </g>
+</svg>

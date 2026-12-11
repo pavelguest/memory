@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-labelledby="05_food-fried-egg-title">
+  <title id="05_food-fried-egg-title">Яичница</title>
+  <g fill="none" stroke="#293F3A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M14 23C11 14 21 6 30 11C38 5 50 10 50 20C62 26 60 39 52 42C52 54 38 59 31 52C21 59 10 52 12 42C2 36 5 26 14 23Z" fill="#FFFCF5"/>
+    <circle cx="33" cy="33" r="12" fill="#F6C45B"/>
+    <path d="M27 29C28 26 31 25 34 26" fill="none" stroke="#FFF3D9" stroke-width="3"/>
+  </g>
+</svg>

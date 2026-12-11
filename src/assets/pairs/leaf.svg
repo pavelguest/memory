@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-labelledby="04_nature-leaf-title">
+  <title id="04_nature-leaf-title">Лист</title>
+  <g fill="none" stroke="#293F3A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M14 49C-1 27 20 8 55 8C56 38 40 60 16 49Z" fill="#7CBA91"/>
+    <path d="M9 57L46 20M24 42L24 28M24 42L38 42M34 32L34 22M34 32L45 32" fill="none"/>
+    <path d="M14 30C16 23 22 19 28 17" fill="none" stroke="#B4D77B" stroke-width="3"/>
+  </g>
+</svg>

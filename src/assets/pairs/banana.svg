@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-labelledby="01_fruits-banana-title">
+  <title id="01_fruits-banana-title">Банан</title>
+  <g fill="none" stroke="#293F3A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M48 9L54 10L53 18C60 34 47 52 31 55C21 57 11 52 7 44L11 40C24 48 43 36 47 18Z" fill="#F6C45B"/>
+    <path d="M11 40C27 46 45 33 49 19" fill="none" stroke="#F3A15D" stroke-width="3"/>
+    <path d="M48 9L54 10L53 16L47 15Z" fill="#BB8963"/>
+    <path d="M7 44L11 40L14 42L10 48Z" fill="#BB8963"/>
+  </g>
+</svg>

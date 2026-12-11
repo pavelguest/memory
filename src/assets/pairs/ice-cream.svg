@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-labelledby="05_food-ice-cream-title">
+  <title id="05_food-ice-cream-title">Мороженое</title>
+  <g fill="none" stroke="#293F3A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M19 30L31 58Q32 60 33 58L45 30Z" fill="#F6C45B"/>
+    <path d="M23 38L37 45M27 48L40 36M22 33L40 42M28 33L42 38" fill="none" stroke="#CB994A" stroke-width="1.6"/>
+    <path d="M17 24C12 19 16 12 22 11C24 3 37 3 41 10C49 9 54 17 49 24C56 31 48 39 42 34C38 40 30 39 27 34C20 39 10 33 17 24Z" fill="#EF7970"/>
+    <path d="M25 14C27 11 31 10 34 11" fill="none" stroke="#FFF3D9" stroke-width="3"/>
+    <path d="M21 25L24 26M38 19L40 17M36 29L39 30" fill="none" stroke="#BB555F" stroke-width="2"/>
+  </g>
+</svg>

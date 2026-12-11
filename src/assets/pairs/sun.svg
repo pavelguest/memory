@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-labelledby="04_nature-sun-title">
+  <title id="04_nature-sun-title">Солнце</title>
+  <g fill="none" stroke="#293F3A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M32 5V11M32 53V59M5 32H11M53 32H59M13 13L17 17M47 47L51 51M13 51L17 47M47 17L51 13" fill="none" stroke-width="2.8"/>
+    <circle cx="32" cy="32" r="17" fill="#F6C45B"/>
+    <path d="M23 25C25 22 28 21 31 21" fill="none" stroke="#FFF3D9" stroke-width="3"/>
+  </g>
+</svg>

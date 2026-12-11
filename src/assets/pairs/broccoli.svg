@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-labelledby="02_vegetables-broccoli-title">
+  <title id="02_vegetables-broccoli-title">Брокколи</title>
+  <g fill="none" stroke="#293F3A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M25 32L26 43L22 56L42 56L38 43L39 32Z" fill="#B4D77B"/>
+    <path d="M32 49V34M32 44L23 36M32 43L42 34" fill="none" stroke="#47986C"/>
+    <path d="M17 38C10 38 6 32 8 26C5 19 11 12 18 13C21 6 30 5 35 9C42 4 52 10 51 17C59 19 60 28 55 33C52 39 45 40 40 36C36 41 26 42 22 36C20 38 18 38 17 38Z" fill="#7CBA91"/>
+    <path d="M18 21C19 16 24 14 28 16M34 20C38 16 44 18 45 23M15 29C17 26 21 26 23 28" fill="none" stroke="#47986C" stroke-width="2.2"/>
+  </g>
+</svg>
