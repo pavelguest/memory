@@ -389,18 +389,17 @@ body {
 .button {
   width: 100%;
   margin: 0;
-  padding: 14px 20px;
+  padding: 12px 24px;
   font: inherit;
   font-weight: 700;
   font-size: 16px;
   color: var(--text);
   background: #f1f5f9;
   border: 0;
-  border-radius: 12px;
+  border-radius: 10px;
   cursor: pointer;
   transition: transform 0.1s ease,
-  filter 0.1s ease,
-  box-shadow 0.1s ease;
+  filter 0.1s ease;
 
   touch-action: manipulation;
 }
@@ -422,7 +421,6 @@ body {
   #ed1a3d 70%,
   #ed435a 100%
   );
-  box-shadow: 0 6px 16px rgba(237, 26, 61, 0.25);
 }
 
 .button-secondary {
@@ -444,7 +442,6 @@ body {
 }
 
 .button-primary:active {
-  box-shadow: none;
   transform: translateY(2px);
   filter: brightness(0.9);
 }
@@ -477,7 +474,7 @@ body {
 }
 
 .pause-value {
-  font-weight: 800;
+  font-weight: 600;
   font-size: 30px;
   line-height: 1.1;
 
@@ -500,7 +497,7 @@ body {
 
 .result-time {
   margin: 4px 0 8px;
-  font-weight: 800;
+  font-weight: 600;
   font-size: 48px;
   line-height: 1;
   color: var(--accent);
